@@ -1,0 +1,46 @@
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.data-table th {
+  background-color: #f3f3f3;
+  color: #333;
+}
+
+.edit-btn, .delete-btn {
+  padding: 5px 10px;
+  margin: 2px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.edit-btn {
+  background-color: #6ab04c;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #eb4d4b;
+  color: white;
+}
+
+.no-data {
+  font-style: italic;
+  margin-top: 20px;
+}
